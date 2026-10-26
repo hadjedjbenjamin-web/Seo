@@ -1,6 +1,8 @@
 https://www.bktech.dev/blog
 https://www.bktech.dev/blog/fr
 https://www.bktech.dev/blog/en
+https://www.bktech.dev/blog/2026-10-26-creation-dapplication-sur-mesure-etapes-budget-et-delais-085841?lang=fr
+https://www.bktech.dev/blog/2026-10-26-combien-coute-une-application-mobile-en-2026-085841?lang=fr
 https://www.bktech.dev/blog/2026-10-19-creation-dapplication-sur-mesure-etapes-budget-et-delais-085559?lang=fr
 https://www.bktech.dev/blog/2026-10-19-combien-coute-une-application-mobile-en-2026-085559?lang=fr
 https://www.bktech.dev/blog/2026-10-12-creation-dapplication-sur-mesure-etapes-budget-et-delais-105351?lang=fr
@@ -99,6 +101,8 @@ https://www.bktech.dev/blog/2026-01-11-combien-coute-une-application-mobile-en-2
 https://www.bktech.dev/blog/2026-01-11-combien-coute-une-application-mobile-en-2026-202946?lang=fr
 https://www.bktech.dev/blog/2026-01-11-combien-coute-une-application-mobile-en-2026-201454?lang=fr
 https://www.bktech.dev/blog/2026-01-11-combien-coute-une-application-mobile-en-2026-122243?lang=fr
+https://www.bktech.dev/blog/2026-10-26-mobile-app-development-cost-in-2026-085841?lang=en
+https://www.bktech.dev/blog/2026-10-26-custom-app-development-timeline-budget-and-process-085841?lang=en
 https://www.bktech.dev/blog/2026-10-19-mobile-app-development-cost-in-2026-085559?lang=en
 https://www.bktech.dev/blog/2026-10-19-custom-app-development-timeline-budget-and-process-085559?lang=en
 https://www.bktech.dev/blog/2026-10-12-mobile-app-development-cost-in-2026-105351?lang=en

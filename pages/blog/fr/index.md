@@ -2,6 +2,8 @@
 
 Derniers articles (clique pour lire) :
 
+- [Creation dapplication sur mesure etapes budget et delais](/blog/2026-10-26-creation-dapplication-sur-mesure-etapes-budget-et-delais-085841?lang=fr)
+- [Combien coute une application mobile en 2026](/blog/2026-10-26-combien-coute-une-application-mobile-en-2026-085841?lang=fr)
 - [Creation dapplication sur mesure etapes budget et delais](/blog/2026-10-19-creation-dapplication-sur-mesure-etapes-budget-et-delais-085559?lang=fr)
 - [Combien coute une application mobile en 2026](/blog/2026-10-19-combien-coute-une-application-mobile-en-2026-085559?lang=fr)
 - [Creation dapplication sur mesure etapes budget et delais](/blog/2026-10-12-creation-dapplication-sur-mesure-etapes-budget-et-delais-105351?lang=fr)
@@ -50,5 +52,3 @@ Derniers articles (clique pour lire) :
 - [Combien coute une application mobile en 2026](/blog/2026-05-18-combien-coute-une-application-mobile-en-2026-070524?lang=fr)
 - [Creation dapplication sur mesure etapes budget et delais](/blog/2026-05-11-creation-dapplication-sur-mesure-etapes-budget-et-delais-065002?lang=fr)
 - [Combien coute une application mobile en 2026](/blog/2026-05-11-combien-coute-une-application-mobile-en-2026-065002?lang=fr)
-- [Creation dapplication sur mesure etapes budget et delais](/blog/2026-05-04-creation-dapplication-sur-mesure-etapes-budget-et-delais-062219?lang=fr)
-- [Combien coute une application mobile en 2026](/blog/2026-05-04-combien-coute-une-application-mobile-en-2026-062219?lang=fr)
