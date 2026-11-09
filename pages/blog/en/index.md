@@ -2,6 +2,8 @@
 
 Latest posts (click to read):
 
+- [Mobile app development cost in 2026](/blog/2026-11-09-mobile-app-development-cost-in-2026-113633?lang=en)
+- [Custom app development timeline budget and process](/blog/2026-11-09-custom-app-development-timeline-budget-and-process-113633?lang=en)
 - [Mobile app development cost in 2026](/blog/2026-11-02-mobile-app-development-cost-in-2026-111220?lang=en)
 - [Custom app development timeline budget and process](/blog/2026-11-02-custom-app-development-timeline-budget-and-process-111220?lang=en)
 - [Mobile app development cost in 2026](/blog/2026-10-26-mobile-app-development-cost-in-2026-085841?lang=en)
@@ -50,5 +52,3 @@ Latest posts (click to read):
 - [Custom app development timeline budget and process](/blog/2026-06-01-custom-app-development-timeline-budget-and-process-084432?lang=en)
 - [Mobile app development cost in 2026](/blog/2026-05-25-mobile-app-development-cost-in-2026-075724?lang=en)
 - [Custom app development timeline budget and process](/blog/2026-05-25-custom-app-development-timeline-budget-and-process-075724?lang=en)
-- [Mobile app development cost in 2026](/blog/2026-05-18-mobile-app-development-cost-in-2026-070524?lang=en)
-- [Custom app development timeline budget and process](/blog/2026-05-18-custom-app-development-timeline-budget-and-process-070524?lang=en)
